@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" alt="HeadsUp Markets logo" width="240"></p>
+
 # HeadsUp Markets
 
 Live crypto prices and top Polymarket odds on your Even Realities G2 glasses — a glanceable heads-up display for traders. **Track 02: Crypto & DeFi.**
